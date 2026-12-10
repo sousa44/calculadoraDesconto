@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <!--style css-->
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <!--media queries-->
+    <link rel="stylesheet" href="assets/css/mediaQueries.css">
+
+    <!--normalize css-->
+    <link rel="stylesheet" href="assets/css/normalize.css">
+
+    <!--bootsrp 5-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+    <!--font awesome 5-->
+    <link rel="stylesheet" href="assets/fontes/fontawesome-free-7.2.0-web/fontawesome-free-7.2.0-web/css/all.min.css">
+</head>
+
+<body style="background-color:#2b0395 ;">
+
+
+    <div class="container-content container"> <!--container-content-->
+
+        <header id="hero-main"> <!--hero-main-->
+
+            <div class="hero-main__logo">
+                <img src="assets/imagens/imagemPrincipal.webp" alt="" class="img-fluid img-desconto">
+            </div>
+
+            <div class="hero-main__text">
+
+                <h1 class="title">
+                    Calculadora de <span class="text-purple">
+                        desconto
+                    </span>
+                </h1>
+
+                <p>
+                    Descubra o valor final do produto com o desconto aplicado!
+                </p>
+
+            </div>
+
+
+
+        </header><!--hero-main-->
+
+
+
+        <main> <!--main-->
+
+
+            <section id="entradasDesconto"> <!--entradasDesconto-->
+
+                <div class="entradasDesconto__content"> <!--entradasDesconto__content-->
+
+
+
+                    <article class="entradaDesconto__item">
+                        <h2 class="entradaDesconto-item__subtitle">
+                            <i class="fa-solid fa-cart-flatbed"></i>
+                            Preço do Produto
+                        </h2>
+
+                        <input type="number" id="precoProduto" class="form-control" placeholder="00,0">
+                    </article>
+
+
+                    <article class="entradaDesconto__item">
+                        <h2 class="entradaDesconto-item__subtitle">
+                            <i class="fa-solid fa-bookmark"></i>
+                            Porcentagem de Desconto
+                        </h2>
+
+                        <input type="number" id="porcentagemProduto" class="form-control" placeholder="00,0">
+
+                    </article>
+
+                </div><!--entradasDesconto__content-->
+
+                <p class="textErro text-danger text-center  fw-bolder">
+
+                </p>
+
+
+                <div class="entradasDesconto__button">
+
+                    <button id="calcularDescontoBtn" class="btn-lg">
+                        <i class="fa-solid fa-calculator"></i>
+                        Calcular Desconto
+                    </button>
+
+
+                    <button id="limparDadosBtn" class="btn-lg mt-3">
+                        <i class="fa-solid fa-calculator"></i>
+                        Limpar dados
+                    </button>
+                </div>
+
+            </section><!--entradasDesconto-->
+
+
+            <div class="precoFinal-container"> <!--precoFinal-container-->
+
+                <section id="precoFinal" class="container"> <!--precoFinal-->
+
+                    <div class="precoFinal__icon precoFinal__item">
+                        <i class="fa-solid fa-circle-check"></i>
+                    </div>
+
+
+                    <div class="precoFinal__number precoFinal__item">
+
+                        <p>
+                            Preço final
+                        </p>
+
+                        <p class="text-number"> R$ <data value="000,00" id="precoFinalNumber">
+                                000,00
+                            </data>
+                        </p>
+
+                    </div>
+
+
+                    <div class="precoFinal__text precoFinal__item">
+
+                        <p>
+                            Você economiza
+                        </p>
+
+                        <p class="economiza-text">R$ <data value="00.00" id="economizaNumber">00,00</data></p>
+
+                    </div>
+
+                </section><!--precoFinal-->
+
+            </div><!--precoFinal-container-->
+
+
+
+        </main><!--main-->
+
+    </div><!--container-content-->
+
+    <!--scripts-->
+
+    <script src="assets/js/script.js"></script>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
